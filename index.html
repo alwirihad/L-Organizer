@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Taekwondo Legion - Coming Soon</title>
+    <meta name="description" content="Taekwondo Legion - Pembentukan Diri, Bukan Hanya Tendangan." />
+
+    <!-- TailwindCSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- AOS (Animate On Scroll) -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+    <style>
+      body {
+        background: linear-gradient(180deg, #0f172a 0%, #0b1220 100%);
+      }
+      .hover-lift {
+        transition: transform 0.4s ease, box-shadow 0.4s ease;
+      }
+      .hover-lift:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+      }
+    </style>
+  </head>
+
+  <body class="min-h-screen flex items-center justify-center text-gray-100 px-4 overflow-x-hidden">
+    <main
+      class="max-w-6xl w-full bg-white/5 border border-white/10 rounded-2xl shadow-2xl p-8 md:p-12 grid md:grid-cols-2 gap-10 items-center"
+    >
+      <!-- Kiri -->
+      <section data-aos="fade-up" data-aos-delay="100">
+        <h1 class="text-sm uppercase tracking-[6px] text-blue-400 mb-4">
+          Coming Soon
+        </h1>
+        <h2 class="text-4xl md:text-5xl font-bold mb-3 text-white">
+          Taekwondo <span class="text-blue-400">Sportta</span>
+        </h2>
+        <p class="text-gray-300 leading-relaxed mb-6">
+          Bukan hanya tentang tendangan, ini tentang pembentukan diri. Segera hadir
+          platform resmi Taekwondo Sportta untuk para atlet dan pelatih di seluruh
+          Indonesia.
+        </p>
+
+        <div class="flex flex-wrap gap-3" data-aos="fade-up" data-aos-delay="300">
+          <a
+            href="https://wa.me/6285694480212"
+            target="_blank"
+            class="inline-flex items-center px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-lg transition-all hover:scale-105"
+          >
+            Hubungi Kami
+          </a>
+          <a
+            href="https://drive.google.com/drive/folders/13t-FlQoBBi0PZWF2jVkbOMAvUaIJv542"
+            target="_blank"
+            class="inline-flex items-center px-5 py-2.5 border border-white/20 hover:border-blue-400 text-blue-300 font-medium rounded-lg transition-all hover:scale-105"
+          >
+            Lihat Data Kejuaraan
+          </a>
+        </div>
+
+        <p class="mt-6 text-sm text-gray-400" data-aos="fade-up" data-aos-delay="500">
+          © 2025 Taekwondo Sportta
+        </p>
+      </section>
+
+      <!-- Kanan -->
+      <section
+        class="flex flex-col items-center md:items-end text-center md:text-right"
+        data-aos="zoom-in"
+        data-aos-delay="400"
+      >
+        <img
+          src="ligaP.jpg"
+          alt="Poster Liga Pelajar Taekwondo"
+          class="w-80 md:w-96 rounded-xl shadow-lg hover-lift"
+        />
+        <p class="text-gray-400 text-sm mt-4" data-aos="fade-up" data-aos-delay="600">
+          Download brosur atau data kejuaraan melalui Google Drive.
+        </p>
+      </section>
+    </main>
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 800,
+        once: true,
+        offset: 80,
+      });
+    </script>
+  </body>
+</html>
